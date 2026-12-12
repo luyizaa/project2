@@ -13,5 +13,5 @@ I am a student in ASE 230 (Server-Side Web Development). I built a REST API in P
 
 ## Contact
 
-- Email: studen email (hidden for privacy)
+- Email: student email (hidden for privacy)
 - GitHub: [github.com/luyizaa](https://github.com/luyizaa)
