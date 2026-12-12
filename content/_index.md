@@ -1,5 +1,5 @@
 ---
-title: "Example used for Project 2"
+Title: "This is the _index.md page in the content folder."
 ---
 
 I rebuilt my Project 1 students / courses REST API with Laravel, MySQL, and Docker, and document it here.
